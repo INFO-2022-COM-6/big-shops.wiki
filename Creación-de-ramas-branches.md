@@ -12,5 +12,7 @@ Pushear/subir los cambios:
 
 `git push origin issue_xx/agregar_footer`
 
-Luego crear el pull request (es una solicitud para que se agreguen nuestros cambios a la versión en desarrollo)
+Luego crear el pull request (es una solicitud para que se agreguen nuestros cambios a la versión en desarrollo, rama `develop`)
+
+Luego una vez tengamos una versión funcionando hacemos el merge a `main`, que va a ser nuestra rama de producción.
 
