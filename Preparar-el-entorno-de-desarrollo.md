@@ -2,10 +2,10 @@
 La idea de esto es poder trabajar en el código usando entornos virtuales, que son algo como instalaciones de python aisladas, normalmente una para cada proyecto, con sus paquetes y módulos instalados para ese proyecto en particular.
 
 ## Resumen:
-`pip install virtualenv` para instalar virtualenv
-`virtualenv venv` para crear el entorno con ese nombre
-`venv\Scripts\activate` para activar el entorno virtual
-`deactivate` # para desactivar el entorno
+* `pip install virtualenv` para instalar virtualenv
+* `virtualenv venv` para crear el entorno con ese nombre
+* `venv\Scripts\activate` para activar el entorno virtual
+* `deactivate` # para desactivar el entorno
 
 ## Pasos para crear un entorno virtual
 * Instalar virtualenv
